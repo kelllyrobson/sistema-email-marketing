@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101827;
+  color: #ffffff;
+}
+
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.card {
+  display: grid;
+  gap: 14px;
+  background: #172033;
+  padding: 24px;
+  border-radius: 16px;
+}
+
+input,
+textarea,
+button {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+}
+
+textarea {
+  min-height: 130px;
+}
+
+button {
+  background: #f97316;
+  color: #ffffff;
+  font-weight: bold;
+  cursor: pointer;
+}
